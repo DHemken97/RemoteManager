@@ -3,8 +3,6 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36705.20 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteManager.SDK", "RemoteManager.SDK\RemoteManager.SDK.csproj", "{CE2E9D6B-7FC1-4432-875C-15C4069FC3B6}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteManager", "RemoteManager\RemoteManager.csproj", "{171AE953-BFF2-4EE4-A1D9-1041F73244D1}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteManager.Tests", "RemoteManager.Tests\RemoteManager.Tests.csproj", "{A7E1D397-9DFA-4E0F-80A5-038FE242CF86}"
@@ -15,10 +13,6 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{CE2E9D6B-7FC1-4432-875C-15C4069FC3B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{CE2E9D6B-7FC1-4432-875C-15C4069FC3B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{CE2E9D6B-7FC1-4432-875C-15C4069FC3B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{CE2E9D6B-7FC1-4432-875C-15C4069FC3B6}.Release|Any CPU.Build.0 = Release|Any CPU
 		{171AE953-BFF2-4EE4-A1D9-1041F73244D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{171AE953-BFF2-4EE4-A1D9-1041F73244D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{171AE953-BFF2-4EE4-A1D9-1041F73244D1}.Release|Any CPU.ActiveCfg = Release|Any CPU

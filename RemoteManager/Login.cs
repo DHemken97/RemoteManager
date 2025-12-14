@@ -16,5 +16,16 @@ namespace RemoteManager
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            openFileDialog1.ShowDialog(this);
+            textBox1.Text = openFileDialog1.FileName;
+        }
+
+        private void btnOK_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
